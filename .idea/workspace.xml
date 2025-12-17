@@ -4,13 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="35f09d19-3b94-4ed5-a2e7-2c9f12674ea9" name="更改" comment="Initial commit">
-      <change afterPath="$PROJECT_DIR$/数据预处理.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/线性代数.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/DiveIntoDeepLearning.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/DiveIntoDeepLearning.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/数据操作.py" beforeDir="false" afterPath="$PROJECT_DIR$/数据操作.py" afterDir="false" />
-    </list>
+    <list default="true" id="35f09d19-3b94-4ed5-a2e7-2c9f12674ea9" name="更改" comment="Initial commit" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -81,7 +75,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1765531330543</updated>
-      <workItem from="1765531331698" duration="17578000" />
+      <workItem from="1765531331698" duration="17888000" />
     </task>
     <task id="LOCAL-00001" summary="Initial commit">
       <option name="closed" value="true" />
@@ -99,7 +93,23 @@
       <option name="project" value="LOCAL" />
       <updated>1765533401280</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Initial commit">
+      <option name="closed" value="true" />
+      <created>1765965028428</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1765965028428</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Initial commit">
+      <option name="closed" value="true" />
+      <created>1765965137236</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1765965137236</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
