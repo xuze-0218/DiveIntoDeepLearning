@@ -43,4 +43,6 @@ import torch
 
 x = torch.tensor([3.0, -4.0, 5.0])
 l1_norm = torch.norm(x, p=1)  # |3| + |-4| + |5| = 12
+l2_norm = torch.norm(x, p=2)  # sqrt（|3**2| + |-4|**2 + |5**2|）=sqrt（50）
 print(f"L₁范数: {l1_norm.item()}")
+print(f"L₁范数: {l2_norm.item()}")
