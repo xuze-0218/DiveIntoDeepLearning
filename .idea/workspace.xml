@@ -4,7 +4,17 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="35f09d19-3b94-4ed5-a2e7-2c9f12674ea9" name="更改" comment="Initial commit" />
+    <list default="true" id="35f09d19-3b94-4ed5-a2e7-2c9f12674ea9" name="更改" comment="initial commit">
+      <change afterPath="$PROJECT_DIR$/matplot.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/myPandas.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mynumpy.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/微积分自动微分.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/概率.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/神经网络与深度学习.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/线性回归_01.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/微积分.py" beforeDir="false" afterPath="$PROJECT_DIR$/K临近.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -29,9 +39,12 @@
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;https://github.com/xuze-0218/DiveIntoDeepLearning.git&quot;,
-    &quot;accountId&quot;: &quot;8d616206-8850-4ace-ad66-99d3948aa589&quot;
+    &quot;accountId&quot;: &quot;801b667a-f365-4ed2-a943-3cab47629e6c&quot;
   }
 }</component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="DEPENDENCY_CHECKER_PROBLEMS_TAB" />
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 1
 }</component>
@@ -46,10 +59,18 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.matplot.executor": "Run",
+    "Python.myPandas.executor": "Run",
+    "Python.mynumpy.executor": "Run",
+    "Python.微积分.executor": "Run",
+    "Python.微积分自动微分.executor": "Run",
     "Python.数据操作.executor": "Run",
     "Python.数据预处理.executor": "Run",
+    "Python.概率.executor": "Run",
     "Python.线性代数.executor": "Run",
+    "Python.线性回归_01.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "master",
     "node.js.detected.package.eslint": "true",
@@ -78,6 +99,10 @@
       <updated>1765531330543</updated>
       <workItem from="1765531331698" duration="18239000" />
       <workItem from="1766019919686" duration="3203000" />
+      <workItem from="1766375161741" duration="359000" />
+      <workItem from="1766481760363" duration="1200000" />
+      <workItem from="1767487243587" duration="26000" />
+      <workItem from="1767487626744" duration="30803000" />
     </task>
     <task id="LOCAL-00001" summary="Initial commit">
       <option name="closed" value="true" />
@@ -167,7 +192,39 @@
       <option name="project" value="LOCAL" />
       <updated>1766022759168</updated>
     </task>
-    <option name="localTasksCounter" value="12" />
+    <task id="LOCAL-00012" summary="initial commit">
+      <option name="closed" value="true" />
+      <created>1766025724605</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1766025724605</updated>
+    </task>
+    <task id="LOCAL-00013" summary="initial commit">
+      <option name="closed" value="true" />
+      <created>1766025738728</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1766025738728</updated>
+    </task>
+    <task id="LOCAL-00014" summary="initial commit">
+      <option name="closed" value="true" />
+      <created>1766025861257</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1766025861257</updated>
+    </task>
+    <task id="LOCAL-00015" summary="initial commit">
+      <option name="closed" value="true" />
+      <created>1766026213264</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1766026213264</updated>
+    </task>
+    <option name="localTasksCounter" value="16" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -187,9 +244,15 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="test" />
     <MESSAGE value="Initial commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="Initial commit" />
+    <MESSAGE value="aaa" />
+    <MESSAGE value="initial commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="initial commit" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/DiveIntoDeepLearning$.coverage" NAME="线性代数 覆盖结果" MODIFIED="1766021559110" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DiveIntoDeepLearning$.coverage" NAME="概率 覆盖结果" MODIFIED="1766042899543" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DiveIntoDeepLearning$matplot.coverage" NAME="matplot 覆盖结果" MODIFIED="1767497732705" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DiveIntoDeepLearning$myPandas.coverage" NAME="myPandas 覆盖结果" MODIFIED="1767599346502" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DiveIntoDeepLearning$_01.coverage" NAME="线性回归_01 覆盖结果" MODIFIED="1766131797809" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DiveIntoDeepLearning$mynumpy.coverage" NAME="mynumpy 覆盖结果" MODIFIED="1767578932555" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
